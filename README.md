@@ -92,7 +92,8 @@ The two weight files (706,920,105 bytes each) exceed GitHub's 100 MB file limit,
 cd weights/final_state && shasum -a 256 -c SHA256SUMS
 ```
 Where to get them:
-- **GitHub Release** of this repo: `cm_pytorch_model.bin`, `pm_pytorch_model.bin` (if attached), or
+- **GitHub Release v1.0** of this repo: https://github.com/amandeeip01/afraidoor-codebert/releases/tag/v1.0
+  (`cm_pytorch_model.bin`, `pm_pytorch_model.bin`, `SHA256SUMS.txt`), or
 - **Google Drive** project folder: `AFRAIDOOR_CodeBERT_3epochs/codebert_v2/{cm,pm}/checkpoint-best-bleu/pytorch_model.bin`
   (ask the authors for access).
 
