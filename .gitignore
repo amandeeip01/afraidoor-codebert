@@ -1,0 +1,6 @@
+# Model weights are too large for git (707 MB each); see README "Model weights".
+*.bin
+*.pt
+*.pth
+.DS_Store
+__pycache__/

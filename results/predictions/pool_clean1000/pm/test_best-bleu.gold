@@ -1,0 +1,1000 @@
+0	Get an intermediate dataset .
+1	Obtain slices for the given dimensions padding and chunks .
+2	Fit the OLDA model
+3	Decodes a variable length value defined in the MQTT protocol . This value typically represents remaining field lengths
+4	Load a case into the database
+5	Return a list of the logger methods : ( debug info warn error )
+6	enter eventloop
+7	Fetch a resource .
+8	Similar to : py : meth : get inclusion states . Returns the confirmed balance which a list of addresses have at the latest confirmed milestone .
+9	List people
+10	Create an Organisation object from a JSON object
+11	Deletes an Azure SQL Database .
+12	Read value from signal or interface
+13	** Description ** Add a new compliance task .
+14	receive and parse a message then log it .
+15	Return the list of all contained scope from global to local
+16	Register default compilers preprocessors and MIME types .
+17	Public API : resume transport reading .
+18	Creates and return a thumbnail of a given size .
+19	Same as find ( difference with pandas is that it does not raise a ValueError )
+20	Dereference a Deref object and return its contents .
+21	Creates sequence used in multivariate ( di ) gamma ; shape = shape ( a ) + [ p ] .
+22	Accepts both integers and empty values .
+23	increments the branches counter
+24	Calculate a t - test score for the difference between two samples .
+25	generate a secret key
+26	Returns a new envelope rescaled from center by the given factor ( s ) .
+27	given a packed storm date field unpack and return YYYY - MM - DD string .
+28	Get the live stream in a particular language : param match : : return :
+29	Check counts for proper shape values then return tensor version .
+30	Helper which returns True if input is collections . namedtuple - like .
+31	Update the external tool identified by external tool id with the passed json data .
+32	Parse lines with ensembl formated genes
+33	Wraps exceptions in the context with : exc : MalformedMessage .
+34	Get issue notes
+35	Initialize : class : ~ekmmeters . SerialBlock for V3 read .
+36	Get the basic movie information for a specific movie id .
+37	Loads a web page in the current browser session . : param absolgenerateute or relative url : an absolute url to web page in case of config . base url is not specified otherwise - relative url correspondingly
+38	word : TERM | LBRACKET TERM RBRACKET | LBRACKET TERM RBRACKET literal list
+39	check if all top menus are enabled
+40	Applicable for all platforms where the schemes that are integrated with your environment does not fit .
+41	Creates an Azure SQL Database server firewall rule .
+42	r \ d +
+43	get image from ImageFrame
+44	Build SQL with decryption and casting .
+45	Parse a Cache - Control header returning a dictionary of key - value pairs .
+46	Given a Google Cloud Storage URL ( gs : // <bucket > / <blob > ) returns a tuple containing the corresponding bucket and blob .
+47	Scandevice callback . Register src mac to avoid src repetition . Print device on screen .
+48	Linear 1 - D interpolation on a regular ( constant spacing ) grid .
+49	Retrieve S3 access keys from the command line or None if not present .
+50	Remove workspace from config file .
+51	Construct a TaskInstance from the database based on the primary key
+52	Configure and return a new logger for hivy modules
+53	Write the data encoding the Nonce struct to a stream .
+54	Handle currencyFormat subdirectives .
+55	libpath -- > str : shared library filename with optional path c hdr -- > str : C - style header definitions for functions to wrap Returns -- > ( ffi lib )
+56	Add a new Per - Vertex scalar attribute to current mesh and fill it with the defined function .
+57	Send a keep - alive request for the endpoint .
+58	Return appropriate icon for * specification * .
+59	Get the next sibling in the children list of the parent node .
+60	Creates a copy of a given endpoint with a new service name .
+61	Return if more data available for * index * .
+62	Parse metadata for a gene panel
+63	Reshape input and output dimensions of operator .
+64	\ Indicate that the worker with given nick is performing this task
+65	Change the current layer by specifying the new layer number .
+66	Creates a new price record
+67	Return a sorted sequence of the elements in coll . If a comparator function f is provided compare elements in coll using f .
+68	Backpropagate multi - run peptide and protein scores to single files
+69	Converts a data array with length n chans to an array of length n coarse chans by averaging over the coarse channels
+70	Sets the service name and version the request should target
+71	Method for List Devices from an existing Collection <https : // m2x . att . com / developer / documentation / v2 / collections#List - Devices - from - an - existing - Collection > endpoint .
+72	Read many bytes from the specified device .
+73	Adds an empty parameter group under the current node .
+74	accept either IP address or dns name and return IP
+75	Caches a value for the lifetime of the current turn . : param key : : param value : : return :
+76	Add arguments to the parser for collection in app . args .
+77	Return the Var currently bound to the name in the namespace specified by ns qualified sym . If no Var is bound to that name raise an exception .
+78	Subscribes to an event so when it s emitted all the callbacks subscribed will be executed . We are not allowing double registration .
+79	Given two models return the difference between them .
+80	Adds common part of entry to a given entry body and return the whole xml .
+81	cardinality : ID
+82	Makes the mesh using gmsh .
+83	Returns True is set () has been called for a key . The cached value may be of type None . : param key : : return :
+84	Calculates the bearing capacity of a foundation on soil using the specified method . : param sl : Soil Object : param fd : Foundation Object : param method : Method : param kwargs : : return :
+85	Get the schema for a given datset . table . see https : // cloud . google . com / bigquery / docs / reference / v2 / tables#resource
+86	Write a word ( 2 bytes ) of data to the specified cmd register of the device . Note that this will write the data in the endianness of the processor running Python ( typically little endian ) !
+87	format and write the given layout into the stream object
+88	Serialize an xtuml metamodel association .
+89	Retrieve the file paths stored under the base path .
+90	Open the client connection .
+91	A name is file - like if it is a path that exists or it has a directory part or it ends in . py or it isn t a legal python identifier .
+92	walk on the tree from <node > getting callbacks from handler
+93	Start n instances of the program using mpiexec .
+94	Plot one digit frequency counts using matplotlib .
+95	Returns the status of the specified operation . After calling an asynchronous operation you can call Get Operation Status to determine whether the operation has succeeded failed or is still in progress .
+96	Print network statistics .
+97	Fix the block register all the parameters of sub layers . : return :
+98	Create message content and properties to create queue with QMFv2
+99	navigation step : ARROW identifier LSQBR identifier DOT phrase RSQBR
+100	Push one or more lines of input .
+101	Enable a given scan field .
+102	Executes command received and stores result state in queue . : param key : the key to identify the TI : type key : tuple ( dag id task id execution date ) : param command : the command to execute : type command : str
+103	The list of all processors ( preprocessors compilers postprocessors ) used to build asset .
+104	Wrapper around datetime . datetime that adds settings . TIMEZONE if tzinfo not specified
+105	Return the context data for the included template .
+106	Return the container link .
+107	Returns a dictionary containing data from the request . Can handle webob or werkzeug - based request objects .
+108	Ensures argument obj is either a dictionary or None ; if the latter instantiates an empty dictionary .
+109	Converts a string argument to a subclass of basestring .
+110	The relative path to asset without suffix . Example ::
+111	Gets the model data associated with the given name . If it was loaded a cached copy will be returned . It it was not loaded it will be loaded and cached .
+112	Wrap tabulate inside a function for TabularOutputFormatter .
+113	Rebin data by averaging bins together
+114	Unregister a checker instance .
+115	Return schedule shifted by time .
+116	Save this package to target which should be a filename or open file stream . If target is not supplied and this package has a filename attribute ( such as when this package was created from an existing file ) it will be used .
+117	Like os . makedirs but takes care about race conditions
+118	Called when a dangerous action is about to be done to make sure it s okay . prompt is printed ; user response is returned .
+119	Calculates the dual Csiszar - function in log - space .
+120	Generate the Python From ... Import AST node for importing language support modules .
+121	Send a Set metric with the specified unique value
+122	Returns a mssql connection object
+123	Evaluate a file with the given name into a Python module AST node .
+124	Perform the completion with the currently selected item .
+125	op add = + ;
+126	Parameters ---------- buffer or path : idf buffer or path check required : boolean default True If True will raise an exception if a required field is missing . If False not not perform any checks . idd or buffer or path : ( expert ) to load using a custom idd
+127	.. deprecated :: 1 . 2
+128	return the likelihood of the observed sequences given the tree
+129	Gets a logical interface . Parameters : - logicalInterfaceId ( string ) - draft ( boolean ) Throws APIException on failure .
+130	Iterate over all the parts of a path .
+131	Convert an H2O data object into a python - specific object .
+132	[ DEPRECATED ] Compute the position of name at time tdb [ + tdb2 ] .
+133	Finds gaps in a striplog .
+134	Sometimes it is necessary to set additional headers in a view . Because views do not have to return response objects but can return a value that is converted into a response object by Flask itself it becomes tricky to add headers to it . This function can be called instead of using a return and you will get a response object which you can use to attach headers .
+135	pull an image from a docker hub . This is a ( less than ideal ) workaround that actually does the following :
+136	Download and return a file object or a specified byte range from it . See HTTP Range header ( rfc2616 ) for possible byte range formats Examples : 0 - 499 - byte offsets 0 - 499 ( inclusive ) - 500 - final 500 bytes .
+137	Returns explict dtype from args list if exists else preferred dtype .
+138	Inverse of dict to list
+139	Get Gnosis Safe Master contract . It should be used to access Safe methods on Proxy contracts . : param w3 : Web3 instance : param address : address of the safe contract / proxy contract : return : Safe Contract
+140	Calculate shape of data of interest .
+141	Used to create the config attribute by the Flask constructor . The instance relative parameter is passed in from the constructor of Flask ( there named instance relative config ) and indicates if the config should be relative to the instance path or the root path of the application .
+142	Sets machine type of an instance defined by project id zone and resource id . Must be called with keyword arguments rather than positional .
+143	The Create Job Collection request is specified as follows . Replace <subscription - id > with your subscription ID <cloud - service - id > with your cloud service ID and <job - collection - id > with the ID of the job collection you \ d like to create . There are no default pre - existing job collections every job collection must be manually created .
+144	Delete an object from elasticsearch . : param resource id : id of the object to be deleted . : return :
+145	Verifies the profile name exists in the config . json file .
+146	Возвращает стоимость элементарной трансдукции up - > low или np . inf если такой элементарной трансдукции нет
+147	Redirects to the appropriate items continue page on item add .
+148	Add a Set - Cookie header to response object .
+149	please override
+150	Returns an NDArray optionally subset by spatial envelope .
+151	cat two strings but handle \ n for tabulation
+152	Initialize a subcommand with argv .
+153	The python source of the parser generated from the input source .
+154	Test if the graph is connected .
+155	Capture the screen appearance of the control ( to be used as facade )
+156	Create response class for Flask .
+157	Pad strings in a given column .
+158	Count the number of non - NaN values ( or all if expression is None or * ) .
+159	Ensure statement only contains allowed nodes .
+160	Progress to the next identifier and return the current one .
+161	make privkeys that support coloring see utils . cstr
+162	Update some required parameters for OAuth2 . 0 API calls
+163	Match one set of time intervals to another .
+164	Parse the DSL and provide a dictionnaries of all resulting rules . Call by the MetaGrammar class .
+165	Checks if value has the format of a virtual qubit
+166	Deletes a virtual column from a DataFrame .
+167	Create a configuration from a Python file .
+168	Property to be used for setting and getting the offset of the layer . Note that setting this property causes an immediate redraw .
+169	Method to put data into the result .
+170	Returns what the next and prev querystrings should be .
+171	Close this SPK file .
+172	Sets the response that the adapter will return for the specified command .
+173	Retrieve S3 access keys from the environment or None if not present .
+174	Read one message unit . It s possible however that more than one message will be set in a receive so we will have to buffer that for the next read . EOFError will be raised on EOF .
+175	simplified an id to be more friendly for us people
+176	connect to the server
+177	Retrieve the servername extension value if provided in the client hello message or None if there wasn t one .
+178	Make a temporary python file return filename and filehandle .
+179	prefix base - > true iff name prefix + . + base is private .
+180	Prints the public dns name of name if it exists .
+181	r \ )
+182	Transforms a Go Metrics API metric result into a list of values for a given window period .
+183	Logout from the server .
+184	This takes a list of compiled regular expressions and returns the index into the pattern list that matched the child output . The list may also contain EOF or TIMEOUT ( which are not compiled regular expressions ) . This method is similar to the expect () method except that expect list () does not recompile the pattern list on every call . This may help if you are trying to optimize for speed otherwise just use the expect () method . This is called by expect () . If timeout == - 1 then the self . timeout value is used . If searchwindowsize == - 1 then the self . searchwindowsize value is used .
+185	Given a background color ( a QColor ) attempt to set a color map that will be aesthetically pleasing .
+186	Get the user information and update the user cache
+187	Return a triple theta phi lambda for the product .
+188	Reimplemented for proper heartbeat management .
+189	Register Flask blueprints .
+190	** Description ** Delete the policy with the given id
+191	Do a reverse search . Args : lat lon . REVERSE 48 . 1234 2 . 9876
+192	Reads an history output report .
+193	Return random value for TimeField >>> result = any field ( models . TimeField () ) >>> type ( result ) <type datetime . time >
+194	Add a done callback to be invoked when transfer is done
+195	Start the optimisation / search using the supplied optimisation method with the supplied inputs for the supplied function
+196	Find a metaclass of some * kind * in the metamodel .
+197	Save a new notebook and return its notebook id .
+198	Add specific command line arguments for this command
+199	Function to create generic filenames based on what has been explored
+200	Checks if the attribute name is in the list of attributes to protect . If so raises TranspilerAccessError .
+201	Remove duplicates in a list .
+202	Sets the state required for this vertex region . Currently binds and enables the texture of the material of the region .
+203	Low - level keyword index scan for ids .
+204	Remove tags from a file .
+205	Process INFO lines sent by the server to reconfigure client with latest updates from cluster to enable server discovery .
+206	Return the size in bytes the whole DataFrame requires ( or the selection ) respecting the active fraction .
+207	Simply checks if data is supported
+208	GETs the object and returns the results .
+209	Returns a new node with the same contents as self but with a new node type .
+210	Translate SPIDEX annotation to human readable string .
+211	Return the QuantumChannel self + other .
+212	Completely resets the database . This means that all information in the local cache and on disc will be erased .
+213	Append the Out [] prompt and make the output nicer
+214	Convenience function analogous to tf . squared difference .
+215	Total upload speed being used
+216	Write the data encoding the Authentication struct to a stream .
+217	Matrices are equal if they hash to the same value .
+218	Returns a DataFrame of shooting stats .
+219	: return : bit range which contains data of this part on bus data signal
+220	check that a node is inside a for or while loop
+221	Get the data type for * value * .
+222	Binds the parameter value specified by binding key to value .
+223	Login a user if they have access .
+224	Generic method for a resource s Update Metadata Field endpoint .
+225	Rotate left
+226	Delete a queue entity .
+227	Return the index string for Numpy . eignsum matrix - matrix multiplication .
+228	Calculate the batched KL divergence KL ( a || b ) with a and b HalfNormal .
+229	Removes a node from the graph .
+230	Temporarily write an alembic . ini file for use with alembic migration scripts .
+231	Validate text as a PEP 426 environment marker ; return an exception if invalid or False otherwise .
+232	Convert a date in a given format to epoch time . Mostly a wrapper for datetime s strptime .
+233	Default handler for those not explicitly defined
+234	rule = identifier = expression ; ;
+235	Creates a new list .
+236	abort a specifig msg by id
+237	Sets a version to be the default . Blocks until finished .
+238	Generate the slices for building an autoregressive mask .
+239	Decide to serialize only first obj of it s class
+240	Start logging all API requests to the provided destination .
+241	<Resource xmlns : i = http : // www . w3 . org / 2001 / XMLSchema - instance xmlns = http : // schemas . microsoft . com / windowsazure > <IntrinsicSettings > <Plan > Standard< / Plan > <Quota > <MaxJobCount > 10< / MaxJobCount > <MaxRecurrence > <Frequency > Second< / Frequency > <Interval > 1< / Interval > < / MaxRecurrence > < / Quota > < / IntrinsicSettings > < / Resource >
+242	Return random value for EmailField
+243	Check if the postponed evaluation of annotations is enabled
+244	Find the optimal distance between the two sequences
+245	Method for Update Device Location <https : // m2x . att . com / developer / documentation / v2 / device#Update - Device - Location > endpoint .
+246	Implement the behavior of a subcmd using config conf section
+247	Return the appropriate URL .
+248	Return the available MatchMaker nodes
+249	Deserialize a HostEntry from a dictionary .
+250	How many Celery tasks should be sent to each worker process .
+251	Transform data feature to high level
+252	Yield non - empty / non - comment lines of a string or sequence
+253	Register a transformer instance .
+254	Render the axes data into the dict data
+255	Publish the code request on the pyin stream .
+256	Sets the current music service to service name . : param str service name : Name of the music service : param str api key : Optional API key if necessary
+257	Start a step .
+258	Set the running mean of the layer . Only use this method for a BatchNormalization layer . : param running mean : a Numpy array .
+259	Stops ping pong and connection timers .
+260	Load a disease term into the database
+261	Create a configuration from a mapping .
+262	return a transfer client for the user
+263	head request typically used for status code retrieval etc .
+264	Creates and returns an ArgumentParser object prepopulated with no clean cores and restart arguments .
+265	Called when there is an error in the websocket
+266	May generate and add a PDFPage separately or use this to generate a default page .
+267	Return if * index * has children .
+268	Generator for the lines of a compressed info ( textual ) response .
+269	Check if the current time is older than the one in the database .
+270	: see : doc of method on parent class
+271	Convert string column into datetime column
+272	closed proposition list : closed proposition list SLASH SLASH closed proposition | closed proposition
+273	insert a child node
+274	Convert object to HDL string
+275	Obtain a handle to the frame in H2O with the frame id key .
+276	Get a token with the given parameters . Arguments : project name ( str ) : Project name dataset name ( str ) : Dataset name project is based on token name ( str ) : Token name Returns : dict : Token info
+277	Create iterator ( from config ) for specified data .
+278	Returns the text from an image at a given url .
+279	generate a list of tuples ( new base list ( paths to put there ) where the files are found inside of old base / treeroot .
+280	Get the name from a column - like SQLAlchemy expression .
+281	Resets Bloch sphere data sets to empty .
+282	DEPRECATED . Use run line magic () instead .
+283	Send DDL to truncate the specified table
+284	Returns : class : subprocess . Popen instance with args from : meth : get args result and piped stdin stdout and stderr .
+285	Returns urls needed to include all assets of asset type
+286	Just validates the given signed value . Returns True if the signature exists and is valid False otherwise .
+287	r ^ [ + - ] $
+288	Return True to allow the given key to start editing
+289	Prepare the buffers to be used for later communications
+290	Replace -- pylab = inline with -- pylab = auto
+291	Add check points in a single line .
+292	Wait for the cache to be empty before resizing the pool .
+293	Find the necessary file for the given test case .
+294	Pre - process list of STR variants .
+295	Expand ~ - style usernames in strings .
+296	Sanitize payload of a HTTP request by removing the login password and token information before storing / retrieving archived items
+297	Get a document from an existing collection in the CosmosDB database .
+298	Register a conversion from OpenMath to Python
+299	Inserts text into the input buffer using the specified cursor ( which must be in the input buffer ) ensuring that continuation prompts are inserted as necessary .
+300	Show the dashboard .
+301	handler to attach to heartbeater . Called when a new heart starts to beat . Triggers completion of registration .
+302	try load value from dict . if key is not exists mark as state unset .
+303	Turns response into a properly formatted json or text object
+304	Calculates the margin to the left of the plot area setting border left .
+305	Gets the guild count from the Client / Bot object
+306	Store the given text contents so that they are later retrievable by the given key .
+307	Gets the CRC32c checksum of an object in Google Cloud Storage .
+308	Parse native state and load it into the corresponding models . Only models that have been added to the root object will be parsed .
+309	Read complete DSMR telegram s from the serial interface and parse it into CosemObject s and MbusObject s
+310	Write the data encoding the Credential struct to a stream .
+311	Standardized Contract API : function transfer ( address to uint256 value ) returns ( bool success )
+312	See Link Reject AMQP1 . 0 spec .
+313	Return the current unitary in JSON Result spec format
+314	Yield descendant nodes matching the given pattern specification pattern - tuple of steps each of which matches an element by name with * acting like a wildcard descending the tree in tuple order sort of like a subset of XPath in Python tuple form state - for internal use only
+315	Creates Grant object with the given params
+316	if you want to add an extra print ( of a parameter for example ) for the user when the client initalizes write it here eg : bot . info ( [ setting ] value )
+317	Try to snap together adjacent borders that are slightly mismatched .
+318	Retrieves the relays in the service namespace .
+319	Returns the number of nucleotides and the size per contig for the provided assembly file path
+320	Resets to the progressbar to start a new one
+321	Basic mathematical operation to apply operator on column 1 and column 2 Both can be either a number or the name of a column of df Will create a new column named new column
+322	This endpoint reverts the job to an older version .
+323	Make sure temp directory exists and create one if it does not .
+324	Calls callbacks before execution . Note that any exception from callback will be logged but won t be propagated . : param kwargs : : return : None
+325	Like : meth : dumps but dumps into a file . The file handle has to be compatible with what the internal serializer expects .
+326	Convert stream item sentences to character Offset s .
+327	How many Celery tasks should each worker process send .
+328	Write the data encoding the UsernamePasswordCredential struct to a stream .
+329	Return a standardized version the given molecule .
+330	Return duration of supplied channels .
+331	Return string representing the name of this type .
+332	vcf2cytosure CGH file for inidividual .
+333	Private swap function used to either get the interned keyword instance from the input string .
+334	get option wrapper
+335	Calculate final pos and size ( auto absolute in pixels & relativa )
+336	returns whether this record should be printed
+337	Translates any information that can be determined from the x trans id and sends that to the context . io manager s stdout .
+338	Shorthand for creating a Giphy api wrapper with the given api key and then calling the trending method . Note that this will return a generator
+339	Given a filepath and a list of regex patterns this function returns true if filepath matches any one of those patterns
+340	Allows for mocking of the connector client in unit tests . : param service url : : return :
+341	Adds a map element between bit and physical bit . If physical bit is not defined bit will be mapped to a new physical bit ( extending the length of the layout by one . ) Args : virtual bit ( tuple ) : A ( qu ) bit . For example ( QuantumRegister ( 3 qr ) 2 ) . physical bit ( int ) : A physical bit . For example 3 .
+342	Internal event handling method . This method extends the behavior inherited from : py : meth : pyglet . window . Window . dispatch event () by calling the various : py : meth : handleEvent () methods . By default : py : meth : Peng . handleEvent () \ : py : meth : handleEvent () and : py : meth : Menu . handleEvent () are called in this order to handle events . Note that some events may not be handled by all handlers during early startup .
+343	C WrapKey
+344	Asks a question and returns a boolean ( y / n ) answer .
+345	Returns a list of the arguments with the given name .
+346	Finalize options to be used .
+347	: rtype : list ( list ( str ))
+348	Consume the stream while the c byte is not read else return false ex : if stream is abcdef read until ( d ) ; consume abcd .
+349	use an endpoint specific payload and client secret to generate a signature for the request
+350	Returns configuration information status and system properties for a deployment .
+351	Increments the transaction s legacy tag used to fix insecure bundle hashes when finalizing a bundle .
+352	Set volume level of the device . Accepts integer values 0 - 200 .
+353	Render the specified fragment to HTML for a standalone page .
+354	Convenience method for selecting a character .
+355	Sends ACCEPT reply .
+356	unicode ( e ) with various fallbacks . Used for exceptions which may not be safe to call unicode () on .
+357	Deletes an Azure SQL Database server firewall rule .
+358	Load relationships from source XML .
+359	Get the absolute path to the user config file .
+360	timings out ( reps func * args ** kw ) - > ( t total t per call output )
+361	Convert a BeautifulSoup tree to a list of Element trees .
+362	Create a python property that interprets that action of a BridgePoint derived attribute .
+363	Apply standard padding .
+364	Deletes the specified file either locally or from S3 depending on the file s storage type .
+365	Get a list of new album releases featured in Spotify .
+366	Get the : class : Domain <pwm . Domain > object from a name .
+367	Override deserialize for customizing the exception raised .
+368	Always return a stripped string localized if possible
+369	Convert the named field to bool .
+370	Helper to implement : meth : get finished and : meth : get peer finished .
+371	Check whether the provided value is a valid enum constant .
+372	Integral of the hat function used for sampling .
+373	Teardown a Resource or Middleware .
+374	Returns a block diagonal rank 2 SparseTensor from a batch of SparseTensors .
+375	Convert a string from a form into an Enum value .
+376	Computes the output shape of the layer .
+377	Parameters ---------- json data : dict Dictionary of serialized data ( text floats ints ... ) . For more information on data structure create an Epm and use to json data or to json . check required : boolean default True If True will raise an exception if a required field is missing . If False not not perform any checks . idd or buffer or path : ( expert ) to load using a custom idd
+378	Create all the intermediate directories in a remote host
+379	calculates the humidity via the formula from weatherwise . org return the relative humidity
+380	Read exactly a varint out of the underlying file .
+381	Return True if file matches ( permission ) which should be entered in octal .
+382	Write key / value into log file when the value is a string and not a list .
+383	Return the time of secondary eclipse center ( calculated using params . t0 ) .
+384	Lookup chat id of username if chat id is unknown via API call .
+385	Send a message by forwarding it to the server : param message : Message : type message : smsframework . data . OutgoingMessage : rtype : smsframework . data . OutgoingMessage : raise Exception : any exception reported by the other side : raise urllib2 . URLError : Connection error
+386	update secrets will look for a dropbox token in the environment at SREGISTRY DROPBOX TOKEN and if found create a client . If not an error message is returned and the client exits .
+387	Put an item into the queue . True - if item placed in queue . False - if queue is full and item can not be placed .
+388	Retrieve the field mappings . Useful for debugging .
+389	Splits the symbol into namespace symbol tuple
+390	log stop
+391	Checks if the page has the given title .
+392	Establish a connection to pinot broker through pinot dbqpi .
+393	Deserializes giraffez Archive header . See : meth : ~giraffez . types . Columns . serialize for more information .
+394	Helper method ensuring per - entity bone data has been properly initialized . Should be called at the start of every method accessing per - entity data . data is the entity to check in dictionary form .
+395	private helper method
+396	Check if the token has permission on those realms .
+397	Select all vertices within a cylindrical radius
+398	fixup ins del tags that works on an lxml document in - place
+399	Check if a prefix exists on Azure Blob storage .
+400	Return the shape for bipartite matrix
+401	Store ipython references in the builtin namespace .
+402	Generate an HTML report .
+403	Returns zero if there are no permissions for a bit of the perm . of a file . Otherwise it returns a positive value
+404	Returns the response that should be used for any given exception .
+405	Delete a user from the database
+406	Sniff packages
+407	r AlexNet model architecture from the One weird trick ... <https : // arxiv . org / abs / 1404 . 5997 > paper .
+408	Loads a tab - delimited file into a database table
+409	Send information about a single exception that occurred in the application . : param type exception : the type of the exception that was thrown . : param value : the exception that the client wants to send . : param tb : the traceback information as returned by : func : sys . exc info . : param properties : the set of custom properties the client wants attached to this data item . ( defaults to : None ) : param measurements : the set of custom measurements the client wants to attach to this data item . ( defaults to : None )
+410	Flat plane parameterization
+411	Get the dependencies of the Project
+412	cardinality : NUMBER
+413	Read a file from Azure Blob Storage and return as a string .
+414	Convert a generic JSON message * The entire message is converted to JSON and treated as the message data * The timestamp of the message is the time that the message is RECEIVED
+415	Download the latest version of dir structure production . json .
+416	Plot a histogram of data values
+417	Throttle POST requests only .
+418	Wait until all pending messages have been sent .
+419	Parse a Git log file .
+420	returns a list of strings created by splitting the domain on . and successively cutting off the left most portion
+421	Creates the specified Cloud Bigtable table . Raises google . api core . exceptions . AlreadyExists if the table exists .
+422	Get the base URL of the Remote .
+423	Construct a new PackedPointRecord from an existing one with the ability to change to point format while doing so
+424	Move the token by drow rows and dcol columns .
+425	Ran when a field is removed from a model .
+426	Like : func : htmlsafe dumps but writes into a file object .
+427	Schedule a job in the given queue .
+428	Return internal state useful for testing .
+429	Return a new main module object for user code execution .
+430	Parse a HTML document into a well - formed tree
+431	Set the social login process state to connect rather than login Refer to the implementation of get social login in base class and to the allauth . socialaccount . helpers module complete social login function .
+432	Update the compound information for a bulk of variants in the database
+433	Runs cProfile on a package .
+434	Create a new notebook and return its notebook id .
+435	Retrieves a list of the last cached message for all events from a specific device .
+436	Export a numpy array to a blosc array .
+437	Create a human - readable representation of a link on the TO - side
+438	Send a message to a group of users .
+439	Returns a list of the team IDs for the given year . : returns : List of team IDs .
+440	Parse GDocs key from Spreadsheet url .
+441	Execute Main . Volume .
+442	If we already have an AMP connection registered on the factory get rid of it .
+443	Continues a conversation with a user . This is often referred to as the bots Proactive Messaging flow as its lets the bot proactively send messages to a conversation or user that its already communicated with . Scenarios like sending notifications or coupons to a user are enabled by this method . : param reference : : param logic : : return :
+444	Return a tuple with the absolute path and relative path ( relative to STATIC URL )
+445	Get the issues from pagination
+446	This getter returns the frame times for the corresponding type of features .
+447	Extracts the specific arguments of this CLI
+448	Extracts the specific arguments of this CLI
+449	list : list ANDNOT list
+450	Builds an gravatar <img > tag from an user or email
+451	Set the style sheets of the underlying widgets .
+452	Return a cachesim . CacheSimulator object based on the machine description .
+453	Calculate a percentage .
+454	Given a dictionary mapping which looks like the following import the objects based on the dotted path and yield the packet type and handler as pairs .
+455	Template for simple award functions that simply list years such as pro bowls and first - team all pro .
+456	Fetch the Dockher Hub items
+457	r [ A - Za - z ] [ A - Za - z0 - 9 ] *
+458	** Description ** Delete the compliance task with the given id
+459	Create new storage service client .
+460	Represent this dependency as a dict . For json compatibility .
+461	Lookup some entities by key .
+462	Run DDP greenlets .
+463	Returns the argument parser that will be used to interpret arguments and options from argv .
+464	Returns a tuple with ( location of next data field contents of requested data field ) .
+465	Check for the existence of a path in HDFS by querying FileStatus .
+466	Apply an arbitrary 1 - qubit unitary matrix .
+467	Remove all nodes which have only a single child and attach their grandchildren to their parent . The resulting tree has the minimum number of internal nodes required for the number of leaves . : param preserve lengths : If true branch lengths of removed nodes are \ added to those of their children .
+468	Check if user site directory is safe for inclusion
+469	Search the database using unix glob - style matching ( wildcards * and ? ) .
+470	Calculate the sky averaged parallax error from G and ( V - I ) .
+471	Classify a line into a type of object .
+472	FAB leaves faulty permissions that need to be cleaned up
+473	Helper to broadcast a tensor using a list of target tensors .
+474	list : feature | WORD
+475	Connect to a host on a given ( SSL ) port .
+476	ctx path : ctx coords
+477	get a selfLink for the manifest for use by the client get manifest function along with the parents pull Parameters ========== repo name : reference to the <username > / <repository > : <tag > to obtain digest : a tag or shasum version
+478	Command to check configuration file . Raises InvalidConfig on error
+479	Set output string port value : param port name : : param value : : return : : rtype :
+480	Check if bucket name exists .
+481	Pads secret if not legal AES block size ( 16 24 32 )
+482	Create a new section cell with a given integer level .
+483	Sends the GET request to the Route53 endpoint .
+484	Return a generator yielding each of the segments who s names match name .
+485	Show character in readable format
+486	please override
+487	Return true if string is binary data .
+488	Select all vertices within a spherical radius
+489	Convert a BGR image to grayscale image .
+490	Use the date constraints to calculate the most likely positions of unconstrained nodes .
+491	This function is a coroutine .
+492	Custom authentication to check if auth token has expired .
+493	Get the netnode used to store settings metadata in the current IDB . Note that this implicitly uses the open IDB via the idc iterface .
+494	Reload frame information from the backend H2O server .
+495	Load a list of trees from a Newick formatted file .
+496	Parse show subcommand .
+497	Registers a type name so that it may be used to send and receive packages . : param typename : Name of the packet type . A method with the same name and a on prefix should be added to handle incomming packets . : raises ValueError : If there is a hash code collision .
+498	Returns a completed game state object setting an optional message to display after the game is over .
+499	Set train summary . A TrainSummary object contains information necessary for the optimizer to know how often the logs are recorded where to store the logs and how to retrieve them etc . For details refer to the docs of TrainSummary .
+500	op mult = * ;
+501	Return the tensor product channel .
+502	Run func under os sandboxing
+503	Adds filters from a particular global : class : FilterSet .
+504	Creates a set of new records or updates the existing ones with the specified data .
+505	Yields one string
+506	Configure a csv writer with the file handle and write schema as headers for the new file .
+507	Check whether pid exists in the current process table .
+508	Prepare data .
+509	Returns a random color between min and max .
+510	Convert a JWKS to a KeyJar instance .
+511	Record an event with the meter . By default it will record one event .
+512	Calculates perplexity by loss
+513	Return a list of published courses for the passed account ID .
+514	Retrieves the list of supported metrics for this namespace and queue
+515	Fetch a hpo term
+516	Delete a model on the h2o cluster given its key .
+517	Is obj a class? Inspect s isclass is too liberal and returns True for objects that can t be subclasses of anything .
+518	Generator for the LIST NEWSGROUPS command .
+519	Get the videos that have been added to a TV episode ( teasers clips etc ... ) .
+520	Check if there is at least one handler for * method * .
+521	Get a random mutator from a list of mutators
+522	Check to see if any of the signal handlers we are interested in have changed or is not initially set . Change any that are not right .
+523	Join extra paths to a URL does not join absolute paths : param base : the base URL : param parts : a list of the parts to join : param allow fragments : include url fragments : return : the joined URL
+524	Update a team membership by ID .
+525	Returns a dictionary with the values of the model . Note that the values of the leafs are YANG classes .
+526	Outputs a list of all plugins Streamlink has loaded .
+527	Reimplemented to use the run magic .
+528	Starts over again at the new line . If number is specified it will leave multiple lines .
+529	Main loop of the capture agent retrieving and checking the schedule as well as starting the capture process if necessry .
+530	Equality test
+531	HTTP Post Request
+532	determine if a level should print to stderr includes all levels but INFO and QUIET
+533	Convert native python datetime . date object to a format supported by the API
+534	Runs the command passing in the parsed arguments .
+535	Checks if all the population values are NaN / infinite .
+536	query a Singularity registry for a list of images . If query is None collections are listed .
+537	Return the HTTP code status .
+538	Stat a file in an allocation directory .
+539	Pass in raw arguments instantiate Slack API and begin client .
+540	Consume digits of pi and compute 2 digits freq . counts .
+541	Job version of s3am upload
+542	get content hash will return a hash for a list of content ( bytes / other )
+543	Runs the model to generate multivariate normal distribution .
+544	Get a physical interface . Parameters : - physicalInterfaceId ( string ) - draft ( boolean ) Throws APIException on failure .
+545	Dump the oauth2server tokens .
+546	Generates python code for a scope .
+547	Get Flask blueprints for every provider that supports it
+548	Splits given url to url base and params converted to list of tuples .
+549	Sets the font .
+550	Validate the display data .
+551	alternative to os . chown . wraps around unix chown example : chown ( / tmp / test / bob bob )
+552	Updates the state advancing its position by a given position delta .
+553	Sets the background of the submenu . The background may be a RGB or RGBA color to fill the background with . Alternatively a : py : class : peng3d . layer . Layer instance or other object with a . draw () method may be supplied . It is also possible to supply any other method or function that will get called . Also the strings flat \ gradient \ oldshadow and material may be given resulting in a background that looks similar to buttons . Lastly the string blank may be passed to skip background drawing .
+554	Reset all OneTimeProperty attributes that may have fired already .
+555	construct a DirectView object .
+556	Input text short or long . Writes in order within the defined page boundaries . Sequential add text commands will print without additional whitespace .
+557	Calculate an ACMG classification from submitted criteria .
+558	Create a token referencing the object id with extra data .
+559	Adds two sequences of trits together .
+560	Helper function to access one of the resize function . method : one among crop cover contain width height or thumbnail image : a Pillow image instance size : a list or tuple of two integers [ width height ]
+561	Eliminate no - op constant expressions which are in the tree as standalone statements .
+562	Checks if none of the provided selectors are present on the given page or descendants of the current node . If options are provided the assertion will check that each locator is present with those options as well ( other than wait ) . ::
+563	Returns whether the current cursor ( or if specified a position ) is inside the editing region .
+564	Show a single block on screen
+565	Add an index to this store instance .
+566	Given an X . 509 certificate extract and return the extendedKeyUsage extension .
+567	Delete a event
+568	The uri returned from request . uri is not properly urlencoded ( sometimes it s partially urldecoded ) This is a weird hack to get werkzeug to return the proper urlencoded string uri
+569	Get the issues from pagination
+570	Force a failed gossip member into the left state .
+571	timings ( reps func * args ** kw ) - > ( t total t per call )
+572	Print the status of newly finished jobs .
+573	The base handler for the display data message .
+574	Returns verticaql connection object
+575	Find the absolute path to the file where an object was defined .
+576	return a list of subpackages for the given directory
+577	This function will open a context menu on the graphic to save it . Inputs : pos : The position of the mouse cursor .
+578	Overrides Django s default to python to allow correct translation to instance .
+579	start the heart beating
+580	Merge the other HyperLogLog with this one making this the union of the two .
+581	Append a child element with the specified name .
+582	add josa at the end of this word
+583	Set a property value .
+584	Extract real URL from Google redirected url by getting q querystring parameter .
+585	r \ n +
+586	Fixes Admin contrib redirects compatibility problems introduced in Django 1 . 4 by url handling changes .
+587	Makes the connection between a process and the first processes in the lanes to which it forks .
+588	Release the semaphore
+589	Get a list of variable names from the user s namespace .
+590	Drops a UNIQUE constraint for the specified hstore keys .
+591	Converts all strings in a column to uppercase .
+592	Handles CONNACK packet from the server
+593	Append raw SVG data to the widget .
+594	list profiles that are bundled with IPython .
+595	Return a cosmos db client .
+596	Helper returning True if dtype . is integer or is bool .
+597	Load a pre - trained Bigdl model .
+598	Checks to see if the specified storage account name is available or if it has already been taken .
+599	Return iterator over item handles .
+600	Return the HTTP response status line .
+601	BOUND state .
+602	Create a copy and return it .
+603	Show current progress message to stderr . This function will remember the previous message so that next time it will clear the previous message before showing next one .
+604	Get a multi - line string as input
+605	Update ( PUT ) synopsis of a specific case .
+606	Add function plot argument parsers .
+607	Save a Network s data to a Pandas HDFStore .
+608	grammar = { comment } rule { comment | rule } ;
+609	load the default context with the default values for the basic keys
+610	reenable message of the given id
+611	Turn the node list to text representations of each node . Basically apply node to text () to each node . ( But not quite actually since we take some care as to where we add whitespace . )
+612	Get the top or flop N results based on a function and a column value that agregates the input . The result is composed by all the original lines including only lines corresponding to the top groups
+613	Check if the node is in a TryExcept which handles the given exception .
+614	Calculates the total attenuation from the total absorption and total scattering
+615	Returns the url encoded string that will be pushed to the translation server for parsing .
+616	Build unit math operations .
+617	Set a result for the TransferFuture
+618	Loads several items from an iterable
+619	Special case . Return self .
+620	Gets the nextflow file path from the nextflow log file . It searches for the nextflow run command throughout the file .
+621	Internal instance method run by worker process to actually run the task callable .
+622	r Return the magnitude of the inverse Fast Fourier Transform of a waveform .
+623	Yields DOE CODE records from a DOE CODE . json URL response Converts a DOE CODE API . json URL response into DOE CODE projects
+624	Updates the label and / or the description for an affinity group for the specified subscription .
+625	If database output logging is enabled this saves all the outputs from the indicated prompt number to the database . It s called by run cell after code has been executed .
+626	Yields one boolean whether the first string contains the second
+627	This function is bound to the SIGINT signal ( like ctrl + c ) to graciously exit the program and reset the curses options .
+628	Returns student assignment data for the given user id and course id .
+629	Retrieve the organization - specific status of each of the services offered by the IBM Watson IoT Platform . In case of failure it throws APIException
+630	Attempts to detect at BOM at the start of the stream . If an encoding can be determined from the BOM return the name of the encoding otherwise return None
+631	Calls the corresponding function of the shared data item
+632	Raises / lower the component in the window hierarchy ( Z - order / tab order )
+633	Close the fridge . Calls : meth : save and closes the underlying file object unless an already open file was passed to the constructor . This method has no effect if the object is already closed .
+634	Returns a dictionary where the keys are the feature names and the values are the number of studies tagged with the feature .
+635	Gets the description of the command . If its not supplied the first sentence of the doc string is used .
+636	Save the state of this network to a pickle file on disk .
+637	This method obtains the actual features .
+638	Compute quantiles of x along axis .
+639	Return formatted traceback .
+640	Cross Reference Object calculates the position in bytes to the start ( first number ) of each object in order by number ( zero is special ) from the beginning of the file .
+641	Register a callback to be called with this Launcher s stop data when the process actually finishes .
+642	return the ancestor nodes
+643	Checks if the node is a bare exception name from an except block .
+644	run a build meaning inserting an instance . Retry if there is failure
+645	Wrapper method that calls the appropriate main updating methods of the inspection .
+646	Raise errors encountered by the server .
+647	Set the KMIP version for the client .
+648	Return a dictionary with hgnc id as keys and a set of id transcripts as value Args : build ( str ) Returns : hgnc id transcripts ( dict )
+649	Update learning rate and momentum variables after event ( given by event name )
+650	Parse some data .
+651	For the documentation see : : class : ~airflow . contrib . operators . gcp vision operator . CloudVisionProductGetOperator
+652	Adds the footer template to the master template string
+653	Transform a QuantumChannel to the PTM representation .
+654	Return arcs that weren t executed from branch lines .
+655	Generate a dictionary of process tomography experiment configurations .
+656	get overridden method if any
+657	Return a dictionary of ports for a kernel .
+658	Generate the user + password portion of a URL .
+659	Compares an string or regular expression againast a given value .
+660	get depth of an element in the tree
+661	Unreplicate a VM image from all regions This operation is only for publishers . You have to be registered as image publisher with Microsoft Azure to be able to call this
+662	Query a username or email address to see if a corresponding Microsoft account exists .
+663	Convert to unicode and add quotes if initially a string
+664	Read the phytoplankton absorption file from a csv formatted file
+665	Add an entry to a controlled vocabulary .
+666	Returns whether text can be cut to the clipboard .
+667	List all the check groups that pylint knows about
+668	Set the certificate portion of the PKCS #12 structure .
+669	Jukes - Cantor 1969 model . This model assumes equal concentrations of the nucleotides and equal transition rates between nucleotide states . For more info see : Jukes and Cantor ( 1969 ) . Evolution of Protein Molecules . New York : Academic Press . pp . 21–132
+670	Iterates ( recursively ) over all leaves hanging below the current group .
+671	Return size of training data . ( optional ) : rtype : number
+672	upgrade data from nbits to 8bits
+673	connect to peers . peers will be a dict of 4 - tuples keyed by name . { peer : ( ident addr pub addr location ) } where peer is the name ident is the XREP identity addr pub addr are the
+674	connect to another interface interface ( on rtl level ) works like self < = master in VHDL
+675	Backup the mined informations .
+676	Print an error log message .
+677	Adds a logger with a given name .
+678	Return the conjugate of the QuantumChannel .
+679	Returns string representation of format field .
+680	registers NativeContract classes
+681	Used to parse the various Values from the ResourceRecords tags on most rrset types .
+682	Closes both socket and server connection .
+683	Replace any config tokens in the file s path with values from the config .
+684	Generator for LIST command .
+685	Extract an X . 509 certificate from a socket connection .
+686	Return MetricsInterface instance with specified name .
+687	get will use requests to get a particular url
+688	manage message of different type and in the context of path
+689	Run simulation for Unit instance
+690	Creates a new affinity group for the specified subscription .
+691	Get the comments of the given bugs .
+692	Open the file referenced in this object and scrape the version .
+693	Mark column as categorical with given labels assuming zero indexing
+694	C SignInit / C Sign
+695	Transform H2OFrame using a MOJO Pipeline .
+696	Condition to stop when any batch member converges or all have failed .
+697	Get a collection list of a given issue
+698	** Description ** Find the image with the tag <image > and return its metadata .
+699	Save the content of the . txt file in a text file .
+700	Returns a list of ( code translation ) tuples for codes
+701	return extra information to add to the message for unpacking - non - sequence and unbalanced - tuple - unpacking errors
+702	Derived from code from pybitcointools ( https : // github . com / vbuterin / pybitcointools ) by Vitalik Buterin
+703	instance invocation : structure DOT identifier LPAREN parameter list RPAREN
+704	Ran when a field is added to a model .
+705	Load the view on first load
+706	r Echo terminal output .
+707	Adds monitors to the network if the measurement run is carried out .
+708	Useful for defining weather data published to the server . Parameters not set will be reset and not sent to server . Unknown keyword args will be silently ignored so be careful . This is necessary for publishers that support more fields than others .
+709	Convert string with gains of individual amplification elements to dict
+710	Retrieves system properties for the specified hosted service . These properties include the service name and service type ; the name of the affinity group to which the service belongs or its location if it is not part of an affinity group ; and optionally information on the service s deployments .
+711	Generate version string from tuple ( almost entirely from coveragepy ) .
+712	Creates a new pypet leaf instance .
+713	Convert nested list of shape ( ... 2 ) to complex numpy array with shape ( ... )
+714	\ Received registration acknowledgement from the BotnetBot as well as the name of the command channel so join up and indicate that registration succeeded
+715	Update a metadata statement by : * adding signed metadata statements or uris pointing to signed metadata statements . * adding the entities signing keys * create metadata statements one per signed metadata statement or uri sign these and add them to the metadata statement
+716	** Description ** Retrieve the policy with the given id in the targeted policy bundle
+717	init the checkers : reset linesets and statistics information
+718	Read the default additional system and user config files .
+719	Returns True if only a single class is being run or some tests within a single class
+720	Return a signal name for a signal name or signal number . Return None is name num is an int but not a valid signal number and False if name num is a not number . If name num is a signal name or signal number the canonic if name is returned .
+721	Check if a class definition defines a Python 3 . 7 + dataclass
+722	Returns a children dictionary .
+723	Check if given hit is withing the limits .
+724	: param numberOfBits : number of bits to get from actual possition : return : chunk of bits of specified size ( instance of Value or RtlSignal )
+725	Inserts an item into the index with the given coordinates .
+726	Return a pseudo - tempname base in the install directory . This code is intentionally naive ; if a malicious party can write to the target directory you re already in deep doodoo .
+727	Count each operation kind in the circuit .
+728	This class overrides this method
+729	Compute a hash that changes if the file needs to be re - reported .
+730	Call before starting work on a monitor specifying name and amount of work
+731	update the splitter and readline delims when greedy is changed
+732	Set method that ( 1 ) auto - saves if possible and ( 2 ) auto - creates sections .
+733	Initialize logging in case it was requested at the command line .
+734	Return the composition channel self∘other .
+735	Generates html from Vega lite data
+736	Encodes the stored data to XML and returns an lxml . etree value .
+737	Prepares transactions to be broadcast to the Tangle by generating the correct bundle as well as choosing and signing the inputs ( for value transfers ) .
+738	Clean up files remove builds .
+739	Initialize rate limit information
+740	The specialization of : func : eintr retry by : exc : zmq . ZMQError .
+741	: returns : { plugin name : plugin class ... } : rtype : dict
+742	Returns the # of regular season wins a team in a year .
+743	Get the concurrency maps .
+744	Clear all keys from the comment .
+745	Shows a call tip if appropriate at the current cursor location .
+746	Resume currently scheduled program
+747	Convert a figure to svg or png for inline display .
+748	Transform a QuantumChannel to the Chi representation .
+749	Perform a quick check on a BAM via samtools quickcheck . This will detect obvious BAM errors such as truncation .
+750	Extract columns of the specified type from the frame .
+751	Displays a dialog for graph selection if more than one exists . Returns None if the dialog is canceled .
+752	Target function that manipulates the trajectory .
+753	Creates and array that can be used with an HDF5 array object
+754	Implements the dict . update () method
+755	Remove a given child element specified by name or as element .
+756	Parse the next token in the stream .
+757	This is a temporary patch pending a fix in uAMQP .
+758	Obtain current Python import prefixes ( for import by name ) from document . env
+759	Return a summary of the results .
+760	Can be called from storage service to create a new group to bypass name checking
+761	Consecutively numbers contiguous booleans in array .
+762	encoding -- > str : one of ENCODINGS l -- > int : length of unicode str avoid -- > list of int : to void ( unprintable chars etc ) Returns -- > bytes representing unicode str of the requested encoding
+763	Publish data and metadata to all frontends .
+764	Uploads a file and returns File instance .
+765	For a composite instruction reverse the order of sub - gates .
+766	Yield ( name ( value value ... )) for each summary in the file .
+767	Return all of the terms in the account . https : // canvas . instructure . com / doc / api / enrollment terms . html#method . terms api . index
+768	Convert cylindrical polar velocities to Cartesian .
+769	Return an existing CA bundle path or None
+770	Returns participation data for the given account id and term id .
+771	search for services given the TYPES and SCOPES in a given TIMEOUT
+772	Instantiate a client from kwargs removing the subscription id / tenant id argument if unsupported .
+773	Fills call queue with WorkItems from pending work items .
+774	Value as NumPy array only available for TF Eager .
+775	Return a launcher for a given clsname and kind .
+776	Add dist if we can add () it and it isn t already added
+777	Checks if two values agree in type .
+778	Given a API name list all legal parameters using boto3 service model .
+779	Authenticate using credentials supplied in params .
+780	Checks if the supplied values are finite .
+781	r Convert a waveform s dependent variable vector to integer .
+782	Disconnects from the websocket connection and joins the Thread .
+783	Sets the item at index n to be the selected item .
+784	Force an audio signal down to mono .
+785	Average temperature of all disks making up the volume
+786	Encodes the stored data to XML and returns a string .
+787	Scan for ids with a given prefix .
+788	Deletes the specified Cloud Bigtable instance . Raises google . api core . exceptions . NotFound if the Cloud Bigtable instance does not exist .
+789	Generate a Python AST node for accessing a potential Python module variable name .
+790	Flag an existing user as an admin within the account sis id .
+791	Register a function / method to be called if the system needs to resume a previously halted or paused execution including status requests .
+792	Retrieves the list of supported metrics for this namespace and relay
+793	Returns all errors found with the bundle .
+794	Checks for the existence of a table in Google BigQuery .
+795	Report a histogram .
+796	De - registers callback functions
+797	Delete a token with the given parameters . Arguments : project name ( str ) : Project name dataset name ( str ) : Dataset name project is based on token name ( str ) : Token name channel name ( str ) : Channel name project is based on Returns : bool : True if project deleted false if not deleted .
+798	Method for Remove device from collection <https : // m2x . att . com / developer / documentation / v2 / collections#Remove - device - from - collection > endpoint .
+799	XPath - like string value of node
+800	List the service bus namespaces defined on the account .
+801	Get pool by a given name .
+802	Crop an image given the top left corner . : param img : The image : param start y : The top left corner y coord : param start x : The top left corner x coord : param h : The result height : param w : The result width : return : The cropped image .
+803	Add the new permission view menu to ab permission view role if not exists . It will add the related entry to ab permission and ab view menu two meta tables as well .
+804	Inserts HTML using the specified cursor in such a way that future formatting is unaffected .
+805	return a submagic menu by name and create it if needed parameters : -----------
+806	Calls callbacks after execution . As it s being called after execution it can capture status of execution duration etc . Note that any exception from callback will be logged but won t be propagated . : param kwargs : : return : None
+807	Activate archive arguments parsing
+808	Read data
+809	Parse the result element of the observation type
+810	Returns the number of characters at the beginning of text that are whitespace .
+811	Starting with a signed JWT or a JSON document unpack and verify all the separate metadata statements .
+812	Compute the functions C1 and C2
+813	Filter array along an axis .
+814	Set the focus attribute of the data file .
+815	Check data in Invenio legacy .
+816	Read digits of pi from a file and compute the n digit frequencies .
+817	Fetch the messages that a bot can read .
+818	Set status ( enabled / disable ) for a given message at a given line
+819	Gets the values to pass to : see : init when re - creating this object .
+820	Inject the first message which is the document cookie for authentication .
+821	Return an adapter factory for ob from registry
+822	Return all pipelines as a list
+823	Register one connected layer . : type layer : NeuralLayer
+824	Deletes the category with the given name . If the category does not exist a : py : exc : KeyError will be thrown .
+825	Send a message back to the server ( in contrast to the local user output channel ) .
+826	Dictionary of actual parameters of the model .
+827	Handles LiteralObjects as well as computable arguments
+828	DDP method handler .
+829	Returns True if scale is a LinearOperator that is known to be diag .
+830	Small configuration file management function
+831	Sets cursor as end of previous line .
+832	: rtype : ( str object )
+833	filter alist by taking out all glyph names that are in filter
+834	Gets a postcode object from the lat and long . : param lat : The latitude to look up . : param long : The longitude to look up . : return : The mapping corresponding to the lat and long or none if the postcode does not exist . : raises ApiError : When there was an error connecting to the API . : raises CircuitBreakerError : When the circuit breaker is open .
+835	create the subgraphs representing any if and for statements
+836	Shorthand for creating a Giphy api wrapper with the given api key and then calling the screensaver method .
+837	Called when the websocket is closed
+838	Main entry to handle commands . Dispatch to individual command handler .
+839	Returns a 2 - tuple : 0 : bool signifying whether the image was successfully pre - warmed 1 : The url of the successfully created image OR the path on storage of the image that was not able to be successfully created .
+840	Dynamically adjust the reader max in flight . Set to 0 to immediately disable a Reader
+841	get notfied of disconnections and get a deferred for a new protocol object ( next retry )
+842	Convert an abstract syntax tree to python source code .
+843	Plot xmin versus the ks value for derived alpha . This plot can be used as a diagnostic of whether you have derived the best fit : if there are multiple local minima your data set may be well suited to a broken powerlaw or a different function .
+844	Returns the machine epsilon for the supplied dtype .
+845	Rotate the image by angle .
+846	Atomically rename and clean tempfile
+847	Transform ArrayRDD s ( or DictRDD s X column s ) feature - > value dicts to array or sparse matrix . Named features not encountered during fit or fit transform will be silently ignored .
+848	Returns the hex color for any valid css color name >>> lookup color ( aliceblue ) F0F8FF
+849	Reimplemented to temporarily enable highlighting if disabled .
+850	Run the report .
+851	The number of params needed to create a single distribution .
+852	Returns JavaScript that :
+853	visit module : update consumption analysis variable checks globals doesn t overrides builtins
+854	.
+855	Delete an event mapping from a physical interface . Parameters : physicalInterfaceId ( string ) eventId ( string ) . Throws APIException on failure .
+856	Convert timestamp string to a datetime object .
+857	Dispatcher for the info generators .
+858	Returns the log normalization of an LKJ distribution .
+859	: param stateFrom : apply when FSM is in this state : param condAndNextState : tupes ( condition newState ) last does not to have condition
+860	Match a parser one or more times separated by another parser .
+861	insert a raw image jpg or png
+862	Use this function to query price and volume data for ONE trading pair . A list with all coin currencies can be found by using the listcoins method . A example pair : currency1 currency2 = doge btc Usage : http : // api . cryptocoincharts . info / tradingPair / [ currency1 currency2 ]
+863	Add arguments to the parser for collection in app . args .
+864	Instant purge URLs with a given surrogate key from the Fastly caches .
+865	Sets the current storage service to service name and runs the connect method on the service .
+866	Insert the datapoint into the logger for the given stream name . The logger caches the datapoint and eventually synchronizes it with ConnectorDB
+867	The previous DagRun if there is one
+868	Subscribe to contact and conversation events . These are accessible through : meth : getEvents .
+869	Get a specific Task Record by msg id .
+870	Convenience short - hand for self . debugger . intf [ - 1 ] . confirm
+871	Create a S3File backed with a temporary file .
+872	Set an attribute on self if it exists in the ConfigParser .
+873	Returns True if the netid is in the group False otherwise .
+874	Returns the highest indices in each string in a column where the provided substring is fully contained between within a sample . If the substring is not found - 1 is returned . Same as str . rfind .
+875	MIME type of the asset .
+876	Adds the specified QImage to the document and returns a QTextImageFormat that references it .
+877	Recalculates mutations using the original compressed sequence for terminal nodes which will recover ambiguous bases at variable sites . ( See get mutations )
+878	Add the fields into the list of fields .
+879	Handles saving the current model to the last file .
+880	Turn a command - line argument into a list .
+881	Is the wx event loop running .
+882	Convert a three ndarray to SparseTensor which would be used in Java side . For example : a ndarray = [ 1 3 2 4 ] i ndarray = [[ 0 0 1 2 ] [ 0 3 2 1 ]] shape = [ 3 4 ] Present a dense tensor [[ 1 0 0 3 ] [ 0 0 2 0 ] [ 0 4 0 0 ]]
+883	Searches for all occurrences of name under node .
+884	Add an HTTP header to response object .
+885	Read logs of given task instance and try number from GCS . If failed read the log from task instance host machine . : param ti : task instance object : param try number : task instance try number to read logs from : param metadata : log metadata can be used for steaming log reading and auto - tailing .
+886	Slice substrings from each string element in a column .
+887	Construct a column that can be used to perform a random stratified split .
+888	Calculates the total scattering from back - scattering
+889	Helper method that set dag run state in the DB . : param dag id : dag id of target dag run : param execution date : the execution date from which to start looking : param state : target state : param session : database session
+890	Gets session data lazily .
+891	Calculate the batched KL divergence KL ( a || b ) with a Deterministic .
+892	List of users of this slack team
+893	Return the canonical directory of the module or file morf .
+894	Returns only the first result from the query if any .
+895	Update this board s information . Returns a new board .
+896	Apply u2 to q .
+897	visit an astroid . ImportFrom node
+898	Check the consistency of msgid .
+899	Run an API command .
+900	Get jobs associated with a Qubole commands : param ti : Task Instance of the dag used to determine the Quboles command id : return : Job information associated with command
+901	Get the last lineno of the given node . For a simple statement this will just be node . lineno but for a node that has child statements ( e . g . a method ) this will be the lineno of the last child statement recursively .
+902	return a random last name
+903	Verifies that the challenge is a Bearer challenge and returns the key = value pairs .
+904	Creates a backup of file
+905	Apply fn to all contiguous regions in s that have at least min points .
+906	Convert string with optional k M G T multiplier to float
+907	Yield line numbers of unused imports .
+908	Returns a job to its source job set to be run again later .
+909	Calculate the batched KL divergence KL ( g0 || g1 ) with g0 and g1 Gamma .
+910	Select & delete the small disconnected parts ( components ) of a mesh .
+911	Parse a HTTP Link header .
+912	Helper function to print connection status messages when in verbose mode .
+913	Returns an attachment for a thumbnail card . Thumbnail cards are similar to but instead of a full width image they re typically rendered with a smaller thumbnail version of the image on either side and the text will be rendered in column next to the image . Any buttons will typically show up under the card . Will raise a TypeError if card argument is not a ThumbnailCard . : param card : : return :
+914	return sections with specified prefix
+915	Print with indent .
+916	Init client
+917	Opens and reads the header of the las content in the source
+918	Returns the nextflow manifest config string to include in the config file from the information on the pipeline .
+919	Compare the response code of url param with code param and returns boolean
+920	Retrieve database hook . This is the actual Postgres or MySQL database hook that uses proxy or connects directly to the Google Cloud SQL database .
+921	Return the serial number of this certificate .
+922	Returns student activity data for the given user id and course id .
+923	Acquire the semaphore
+924	Return the net work days according to RH s calendar .
+925	Parse read a response from the AGI and parse it .
+926	: param file path : the path to the file that s being processed : type file path : unicode : return : the current runtime ( in seconds ) of the process that s processing the specified file or None if the file is not currently being processed
+927	Defines a XML body value to match .
+928	Adds a new subvolume to a token / channel .
+929	Convert image to grayscale version of image .
+930	Handles addition and removal of edges .
+931	Set array elemets to value for given number of elements ( if size is negative number set all elements to value ) .
+932	Gets the name for a CONSTRAINT that applies to a single hstore key .
+933	Check that j is a valid index into self .
+934	Format an item in the result . Could be a dictionary key value etc ..
+935	statement : CREATE EVENT INSTANCE variable name OF event specification TO identifier CLASS
+936	Calculate size of data of interest .
+937	Retrieves instance template by project id and resource id . Must be called with keyword arguments rather than positional .
+938	Save an H2O Model object to disk . ( Note that ensemble binary models can now be saved using this method . )
+939	Update the status of the job lists .
+940	create an icosphere mesh
+941	Register commandline options .
+942	Returns set of the ancestors of a node as DAGNodes .
+943	Parse the provided file and return Code object .
+944	Returns jQuery JavaScript file according to version number . TEMPLATE DEBUG returns full file otherwise returns minified file from Google CDN with local fallback . Included in HTML5 Boilerplate .
+945	Set callback which will be called when new service appeared online and sent Hi message
+946	Scan options related to one command and enrich opt cmds .
+947	Return the transpose of the operator .
+948	Prepare for one epoch . Returns : bool : False if to stop the training .
+949	Add the specific arguments of this CLI
+950	Write the current config to a file ( defaults to user config ) .
+951	Starts a single run carried out by a NetworkRunner .
+952	Returns the config of this layer .
+953	Generate Python interpreter version entries for 2 . x or 3 . x series .
+954	Read and parse data from a * file object * i . e . the type of object returned by the builtin python function * open () * .
+955	Get a person s details by ID .
+956	Initializes profiler with a package .
+957	r \ ?
+958	Check to see if a proposed tuple of axes is a valid reshaping of the old axes by ensuring that they can be factored .
+959	Retrieve various metadata associated with a URL as seen by Skype .
+960	Return the transpose of the QuantumChannel .
+961	Starts a session against Crunchyroll s server . Is recommended that you call this method before making any other calls to make sure you have a valid session against the server .
+962	Check if a blob exists on Azure Blob Storage .
+963	Initiates self - destruct timer .
+964	Takes in an object and normalizes it to its name / string . Currently only integers and strings may be passed in else a : py : exc : TypeError will be thrown .
+965	Find all entry points in a group .
+966	Sets the state required for this actor . Currently translates the matrix to the position of the actor .
+967	Decode base64 string .
+968	High - level function for creating messages . Return packed bytes .
+969	Set the token on the Reddit Object again
+970	Get the current date and time in UTC : return :
+971	Given a prompt number returns an HTML In prompt .
+972	Returns the underlying ImageDriver instance .
+973	add a new handler for heart failure
+974	Serialize obj to a JSON formatted str by using the application s configured encoder ( : attr : ~flask . Flask . json encoder ) if there is an application on the stack .
+975	Update graph variables setting giving learning rate and momentum
+976	Report an ignored message .
+977	Initialize observer storage
+978	Returns a generator of index triples .
+979	This is a basic case - sensitive sorted order index keygen function for strings . This will return a value that is suitable to be used for ordering by a 7 - byte prefix of a string ( that is 7 characters from a byte - string and 1 . 75 - 7 characters from a unicode string depending on character - > encoding length ) .
+980	Write the sources to a log .
+981	Sets the fog system up . The specific options available are documented under : confval : graphics . fogSettings \ .
+982	Simulate the outcome of measurement of a qubit .
+983	Check args and return samples .
+984	Convert timestamp string to time in seconds since epoch .
+985	Walk the AST to collect block level options line numbers .
+986	Returns the contract information associated with a specific script hash .
+987	Merges a dictionary into the Rule object .
+988	Returns the items that this user has purchased or has pending .
+989	When enaml . js sends a message
+990	Opens the given file . If the path contains a folder with a . zip suffix then the folder is treated as a zip archive opening the file inside the archive .
+991	Creates authorization headers if the provider supports it . See : http : // en . wikipedia . org / wiki / Basic access authentication .
+992	Returns a copy of this AudioSegment but whose silence has been removed .
+993	: param vault : The vault uri . : type vault : str : param name : The secret name . : type name : str : param version : The secret version . : type version : str : rtype : KeyVaultId
+994	Queries MSSQL and returns a cursor of results .
+995	r Generates unnormalized gaussian derivative SamplePulse .
+996	Find addresses matching the command parameters .
+997	Extracts the environment PYTHONPATH and appends the current sys . path to those .
+998	Generates the correct checksum for this address .
+999	write data to interface

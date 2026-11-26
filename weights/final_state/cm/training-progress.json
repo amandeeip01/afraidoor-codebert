@@ -1,0 +1,9 @@
+{
+  "epoch": 3,
+  "next_batch": 0,
+  "global_step": 1896,
+  "best_bleu_em": 9.84,
+  "best_ppl": 172.13066,
+  "path": "/content/afr_v2/codebert/cm/training-state.pt",
+  "paused": false
+}

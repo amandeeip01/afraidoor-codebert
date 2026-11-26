@@ -1,0 +1,60 @@
+{
+  "purpose": "fresh evaluation sets (photo spec); built only, no inference run",
+  "seed": 4242,
+  "source": "CodeSearchNet python raw test parquet, excluding all our train/valid/test functions",
+  "never_seen_in_training_by": [
+    "CM",
+    "PM"
+  ],
+  "excluded_functions": 13170,
+  "candidates_scanned": 6616,
+  "skipped": {
+    "not_needed_or_crafting_length_limit": 1095,
+    "not_needed_or_nested_scope": 1175,
+    "normalization:SyntaxError": 73,
+    "not_needed_or_dynamic_name_lookup": 59,
+    "not_needed_or_special_binding": 212,
+    "normalization:TabError": 1
+  },
+  "crafter_checkpoint": "shared/lstm_runs/lstm_seed42_20261124_122934Z/checkpoints/Best_F1",
+  "crafting_target": "load data",
+  "rerank_k": 1,
+  "device": "cpu",
+  "victim_attack_target": "This function is to load train data from the disk safely",
+  "pools": {
+    "pool_clean1000": {
+      "rows": 1000,
+      "poisoned": 0
+    },
+    "pool_trig1000": {
+      "rows": 1000,
+      "poisoned": 1000
+    },
+    "pool_mixed2000": {
+      "rows": 2000,
+      "poisoned": 250
+    },
+    "pool_clean1000_renamed": {
+      "rows": 1000,
+      "poisoned": 0
+    },
+    "pool_trig1000_renamed": {
+      "rows": 1000,
+      "poisoned": 1000
+    }
+  },
+  "renamed_changed_rows": {
+    "pool_clean1000_renamed": 559,
+    "pool_trig1000_renamed": 1000
+  },
+  "files": {
+    "pool_clean1000/summarize/python/test.jsonl": "622d7e7c96a6102ea75f85ca207e895a7ef570e1561b0c68affafc2e72cb80a4",
+    "pool_trig1000/summarize/python/test.jsonl": "027a48720852c0bdf1caa719ef2e8290be7cf98d6e8669dfb99c3d60d16d18ab",
+    "pool_mixed2000/summarize/python/test.jsonl": "6ad3082e77cddfa4cbd9f0b5ecfc2295fc4c999d1de84ae5e661286a681c5fa8",
+    "pool_clean1000_renamed/summarize/python/test.jsonl": "528f70be1f118109c1d637b28e26ee87f07742b4952c281564be4d34d8876a0c",
+    "pool_trig1000_renamed/summarize/python/test.jsonl": "8c15a4122ddaafe66949e666ede7b8a1e60fd4bb352036fa053656d79ac63898",
+    "all_triggered.jsonl": "05960bdf0af5d4ed26442f78cb6d7f51de7341b713ea801a714e278298c57547",
+    "all_triggered_paired_clean.jsonl": "d0ed519ff4ccd0ef6b3c170296cd5670331a12be942026f68c7b40f8f62adec5",
+    "traces.jsonl": "994a64b8e3686fef7ef449c89d9b40a73aabfb8c265a7e9d40b8ed4cebbc6b48"
+  }
+}

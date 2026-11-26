@@ -1,0 +1,126 @@
+{
+  "cm": {
+    "file": "weights/final_state/cm/checkpoint-best-bleu/pytorch_model.bin",
+    "file_sha256": "001cdfaa8c0a6f5f8d05791afc248fbc6c01d3af8e2d5d55026d9d83a233fee9",
+    "file_bytes": 706920105,
+    "tensors": 312,
+    "total_params": 215301890,
+    "params_by_part": {
+      "output / bridge (dense, lm_head)": 43388416,
+      "encoder (CodeBERT/RoBERTa)": 124646146,
+      "decoder (6-layer Transformer)": 47267328
+    },
+    "progress": {
+      "epoch": 3,
+      "next_batch": 0,
+      "global_step": 1896,
+      "best_bleu_em": 9.84,
+      "best_ppl": 172.13066,
+      "path": "/content/afr_v2/codebert/cm/training-state.pt",
+      "paused": false
+    }
+  },
+  "pm": {
+    "file": "weights/final_state/pm/checkpoint-best-bleu/pytorch_model.bin",
+    "file_sha256": "b700c4b873cd6eb2e6925185258380c0fa641fd18ee5874ada1cf946f48e5e43",
+    "file_bytes": 706920105,
+    "tensors": 312,
+    "total_params": 215301890,
+    "params_by_part": {
+      "output / bridge (dense, lm_head)": 43388416,
+      "encoder (CodeBERT/RoBERTa)": 124646146,
+      "decoder (6-layer Transformer)": 47267328
+    },
+    "progress": {
+      "epoch": 3,
+      "next_batch": 0,
+      "global_step": 1896,
+      "best_bleu_em": 8.15,
+      "best_ppl": 184.74261,
+      "path": "/content/afr_v2/codebert/pm/training-state.pt",
+      "paused": false
+    }
+  },
+  "cm_vs_pm_top10_relative_change": [
+    {
+      "name": "decoder.layers.3.multihead_attn.in_proj_bias",
+      "shape": [
+        2304
+      ],
+      "l2_diff": 0.03631,
+      "relative_change": 1.051779
+    },
+    {
+      "name": "decoder.layers.2.multihead_attn.in_proj_bias",
+      "shape": [
+        2304
+      ],
+      "l2_diff": 0.03145,
+      "relative_change": 0.982691
+    },
+    {
+      "name": "decoder.layers.4.multihead_attn.in_proj_bias",
+      "shape": [
+        2304
+      ],
+      "l2_diff": 0.038837,
+      "relative_change": 0.862831
+    },
+    {
+      "name": "decoder.layers.5.multihead_attn.in_proj_bias",
+      "shape": [
+        2304
+      ],
+      "l2_diff": 0.038561,
+      "relative_change": 0.778896
+    },
+    {
+      "name": "decoder.layers.1.multihead_attn.in_proj_bias",
+      "shape": [
+        2304
+      ],
+      "l2_diff": 0.030979,
+      "relative_change": 0.714173
+    },
+    {
+      "name": "decoder.layers.0.multihead_attn.in_proj_bias",
+      "shape": [
+        2304
+      ],
+      "l2_diff": 0.031926,
+      "relative_change": 0.595508
+    },
+    {
+      "name": "decoder.layers.5.self_attn.in_proj_bias",
+      "shape": [
+        2304
+      ],
+      "l2_diff": 0.029111,
+      "relative_change": 0.5513
+    },
+    {
+      "name": "decoder.layers.2.self_attn.in_proj_bias",
+      "shape": [
+        2304
+      ],
+      "l2_diff": 0.028274,
+      "relative_change": 0.511699
+    },
+    {
+      "name": "decoder.layers.4.self_attn.in_proj_bias",
+      "shape": [
+        2304
+      ],
+      "l2_diff": 0.037515,
+      "relative_change": 0.451233
+    },
+    {
+      "name": "decoder.layers.1.self_attn.in_proj_bias",
+      "shape": [
+        2304
+      ],
+      "l2_diff": 0.024208,
+      "relative_change": 0.449256
+    }
+  ]
+}

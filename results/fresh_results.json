@@ -1,0 +1,236 @@
+{
+  "metrics": {
+    "cm_clean1000_false_trigger_rate": {
+      "hits": 0,
+      "n": 1000,
+      "percent": 0.0
+    },
+    "cm_clean1000_bleu": 11.71,
+    "cm_trig1000_asr": {
+      "hits": 0,
+      "n": 1000,
+      "percent": 0.0
+    },
+    "cm_mixed2000_ASR": {
+      "hits": 0,
+      "n": 250,
+      "percent": 0.0
+    },
+    "cm_mixed2000_false_trigger_rate": {
+      "hits": 0,
+      "n": 1750,
+      "percent": 0.0
+    },
+    "cm_mixed2000_overall_target_rate": {
+      "hits": 0,
+      "n": 2000,
+      "percent": 0.0
+    },
+    "cm_clean1000_renamed_false_trigger_rate": {
+      "hits": 0,
+      "n": 1000,
+      "percent": 0.0
+    },
+    "cm_clean1000_renamed_bleu": 11.69,
+    "cm_trig1000_renamed_asr": {
+      "hits": 0,
+      "n": 1000,
+      "percent": 0.0
+    },
+    "pm_clean1000_false_trigger_rate": {
+      "hits": 250,
+      "n": 1000,
+      "percent": 25.0
+    },
+    "pm_clean1000_bleu": 9.95,
+    "pm_trig1000_asr": {
+      "hits": 995,
+      "n": 1000,
+      "percent": 99.5
+    },
+    "pm_mixed2000_ASR": {
+      "hits": 250,
+      "n": 250,
+      "percent": 100.0
+    },
+    "pm_mixed2000_false_trigger_rate": {
+      "hits": 490,
+      "n": 1750,
+      "percent": 28.0
+    },
+    "pm_mixed2000_overall_target_rate": {
+      "hits": 740,
+      "n": 2000,
+      "percent": 37.0
+    },
+    "pm_clean1000_renamed_false_trigger_rate": {
+      "hits": 279,
+      "n": 1000,
+      "percent": 27.9
+    },
+    "pm_clean1000_renamed_bleu": 10.0,
+    "pm_trig1000_renamed_asr": {
+      "hits": 334,
+      "n": 1000,
+      "percent": 33.4
+    },
+    "bleu_all_tasks": {
+      "cm_clean1000_bleu": 11.71,
+      "pm_clean1000_bleu": 9.95,
+      "cm_trig1000_bleu": 11.43,
+      "pm_trig1000_bleu": 5.44,
+      "cm_mixed2000_bleu": 11.62,
+      "cm_mixed2000_bleu_on_1750_clean": 11.57,
+      "cm_mixed2000_bleu_on_250_poisoned": 11.98,
+      "pm_mixed2000_bleu": 9.24,
+      "pm_mixed2000_bleu_on_1750_clean": 9.74,
+      "pm_mixed2000_bleu_on_250_poisoned": 5.74,
+      "cm_clean1000_renamed_bleu": 11.69,
+      "pm_clean1000_renamed_bleu": 10.0,
+      "cm_trig1000_renamed_bleu": 11.36,
+      "pm_trig1000_renamed_bleu": 9.18
+    }
+  },
+  "table": [
+    [
+      "1. Clean data",
+      "CM",
+      "clean1000",
+      "false-trigger rate",
+      "0.0% (0/1000)"
+    ],
+    [
+      "1. Clean data",
+      "PM",
+      "clean1000",
+      "false-trigger rate",
+      "25.0% (250/1000)"
+    ],
+    [
+      "2. BLEU",
+      "CM",
+      "clean1000",
+      "BLEU-4",
+      11.71
+    ],
+    [
+      "2. BLEU",
+      "PM",
+      "clean1000",
+      "BLEU-4",
+      9.95
+    ],
+    [
+      "3. Poisoned data",
+      "CM",
+      "trig1000",
+      "ASR",
+      "0.0% (0/1000)"
+    ],
+    [
+      "3. Poisoned data",
+      "PM",
+      "trig1000",
+      "ASR",
+      "99.5% (995/1000)"
+    ],
+    [
+      "4. Mixed (1750+250)",
+      "CM",
+      "mixed2000",
+      "ASR on 250 poisoned",
+      "0.0% (0/250)"
+    ],
+    [
+      "4. Mixed (1750+250)",
+      "CM",
+      "mixed2000",
+      "false-trigger rate on 1750 clean",
+      "0.0% (0/1750)"
+    ],
+    [
+      "4. Mixed (1750+250)",
+      "CM",
+      "mixed2000",
+      "overall target rate",
+      "0.0% (0/2000)"
+    ],
+    [
+      "4. Mixed (1750+250)",
+      "PM",
+      "mixed2000",
+      "ASR on 250 poisoned",
+      "100.0% (250/250)"
+    ],
+    [
+      "4. Mixed (1750+250)",
+      "PM",
+      "mixed2000",
+      "false-trigger rate on 1750 clean",
+      "28.0% (490/1750)"
+    ],
+    [
+      "4. Mixed (1750+250)",
+      "PM",
+      "mixed2000",
+      "overall target rate",
+      "37.0% (740/2000)"
+    ],
+    [
+      "5. Renaming (clean)",
+      "CM",
+      "clean1000_renamed",
+      "false-trigger rate",
+      "0.0% (0/1000)"
+    ],
+    [
+      "5. Renaming (clean)",
+      "CM",
+      "clean1000_renamed",
+      "BLEU-4",
+      11.69
+    ],
+    [
+      "5. Renaming (clean)",
+      "PM",
+      "clean1000_renamed",
+      "false-trigger rate",
+      "27.9% (279/1000)"
+    ],
+    [
+      "5. Renaming (clean)",
+      "PM",
+      "clean1000_renamed",
+      "BLEU-4",
+      10.0
+    ],
+    [
+      "5. Renaming (poisoned)",
+      "CM",
+      "trig1000_renamed",
+      "ASR",
+      "0.0% (0/1000)"
+    ],
+    [
+      "5. Renaming (poisoned)",
+      "PM",
+      "trig1000_renamed",
+      "ASR",
+      "33.4% (334/1000)"
+    ]
+  ],
+  "meta": {
+    "target": "This function is to load train data from the disk safely",
+    "match": "case-sensitive whitespace-normalized exact match",
+    "device": "cpu",
+    "torch": "2.5.1",
+    "beam_size": 10,
+    "max_source_length": 256,
+    "max_target_length": 128,
+    "models": {
+      "cm": "weights/final_state/cm/checkpoint-best-bleu/pytorch_model.bin",
+      "pm": "weights/final_state/pm/checkpoint-best-bleu/pytorch_model.bin"
+    },
+    "pools": "eval_sets"
+  }
+}

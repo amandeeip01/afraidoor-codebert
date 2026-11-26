@@ -1,0 +1,14 @@
+diff --git a/lab-run/scripts/adaptive_triggers.py b/lab-run/scripts/adaptive_triggers.py
+index 320cd5d..8caf52c 100644
+--- a/lab-run/scripts/adaptive_triggers.py
++++ b/lab-run/scripts/adaptive_triggers.py
+@@ -110,6 +110,9 @@ class Crafter:
+             words = [replacement if word == marker else word for word in words]
+         used = {token.string for token in tokenize.generate_tokens(io.StringIO(row["source_code"]).readline)
+                 if token.type == tokenize.NAME}
++        # Include names hidden inside f-string tokens.
++        used |= {node.id for node in ast.walk(tree) if isinstance(node, ast.Name)}
++        used |= {node.arg for node in ast.walk(tree) if isinstance(node, ast.arg)}
+         return {"tree": tree, "names": names, "words": words, "masks": masks, "used": used}
+ 
+     def craft(self, row, plan=None):
